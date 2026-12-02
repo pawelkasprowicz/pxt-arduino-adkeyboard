@@ -1,15 +1,11 @@
 {
     "name": "pxt-arduino-adkeyboard",
     "version": "0.0.1",
-    "description": "MakeCode extension for Arduino ADKeyboard 5-button analog directional keypad for BBC micro:bit V2.",
+    "description": "Arduino ADKeyboard - 5-button analog keypad for micro:bit V2 (EN/PL).",
     "dependencies": {
-        "core": "*",
-        "radio": "*",
-        "microphone": "*"
+        "core": "*"
     },
     "files": [
-        "main.blocks",
-        "main.ts",
         "README.md",
         "adkeyboard.ts"
     ],
